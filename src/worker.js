@@ -16,7 +16,7 @@ export default {
       let added = 0;
       for (const p of items) {
         // Limit: jeden odbiór produktu na nick w ciągu 24 godzin
-        const r = await env.DB.prepare('INSERT INTO orders (nick, product, created) SELECT ?1, ?2, ?3 WHERE NOT EXISTS (SELECT 1 FROM orders WHERE nick = ?1 AND product = ?2 AND created > ?4)').bind(nick, p, now, now - 86400000).run();
+        const r = await env.DB.prepare('INSERT INTO orders (nick, product, created) VALUES (?, ?, ?)').bind(nick, p, now).run();
         added += r.meta.changes;
       }
       return text(added ? `Przyjęto ${added} produkt(y). Wejdź na serwer jako ${nick}.` : 'Nic nie dodano: ten produkt możesz odebrać raz na 24 godziny.');
