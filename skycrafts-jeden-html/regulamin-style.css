@@ -1,0 +1,7 @@
+body{margin:0;padding:32px 16px;background:#12151c;color:#fff;font-family:system-ui,sans-serif}
+main{max-width:800px;margin:auto;display:grid;gap:16px}
+details{background:#1a202a;border:1px solid #333d4c;border-radius:12px;padding:0 24px;interpolate-size:allow-keywords}
+summary{cursor:pointer;padding:16px 0;font-size:18px;font-weight:800}
+details div{padding-bottom:16px;color:#aab4c3;font-size:14px;line-height:1.6}
+details::details-content{height:0;overflow:clip;transition:height .45s,content-visibility .45s allow-discrete}
+details[open]::details-content{height:auto}
