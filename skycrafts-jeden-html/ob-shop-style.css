@@ -9,14 +9,11 @@
 .btn:focus-visible{outline:3px solid #fff}
 
 .panel-svip{position:relative;flex:1;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 45% 50% at 50% 55%,#ff8a0080,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
-
 .panel-vip{position:relative;flex:1;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#8a4e1680,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
-
 .panel-elita{position:relative;flex:1;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#6b3fb880,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
 .panel-legenda{position:relative;flex:1;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#b8262680,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
 
 .kat-vip{color:#f5be4b;font-size:14px;font-weight:700}
-
 .kat-svip,.opis,.karta [class^="kat-"],.karta p{display:none}
 .kat-elita{color:#b99aff;font-size:14px;font-weight:700}
 .kat-legenda{color:#ff6b6b;font-size:14px;font-weight:700}
