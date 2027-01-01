@@ -1,0 +1,7 @@
+{
+  "name": "nowastrona",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-31",
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_name": "skycrafts-shop", "database_id": "5d646c55-d2c7-4b5a-b386-5351bb4b3815" }]
+}
