@@ -1,10 +1,6 @@
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#11151d;font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;color:#fff}
 .karta{width:min(288px,94vw);box-sizing:border-box;overflow:hidden;border:1px solid #2a3242;border-radius:12px;background:#1a202b}
-.panel{position:relative;height:172px;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#8a4e1680,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
-.postac{position:absolute;top:12px;left:50%;height:230px;transform:translateX(-50%)}
-.tag{position:absolute;top:12px;left:12px;padding:5px 9px;border:1px solid #346096;border-radius:4px;background:#1b263a;color:#f5be4b;font-size:11px;font-weight:700}
 .tresc{padding:20px}
-.kat{color:#f5be4b;font-size:14px;font-weight:700}
 h3{margin:8px 0 12px;font-size:19px}
 p{margin:0 0 20px;color:#b7c0d0;font-size:14px;line-height:1.6}
 .dol{display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid #2a3242}
@@ -12,3 +8,20 @@ p{margin:0 0 20px;color:#b7c0d0;font-size:14px;line-height:1.6}
 .btn{padding:12px 14px;border-radius:8px;background:#242d3c;color:#fff;font-size:14px;font-weight:600;text-decoration:none}
 .btn:hover{background:#303b4f}
 .btn:focus-visible{outline:3px solid #fff}
+
+
+.panel-vip{position:relative;height:172px;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#8a4e1680,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
+.panel-svip{position:relative;height:172px;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#ff8a0080,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
+.panel-elita{position:relative;height:172px;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#6b3fb880,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
+.panel-legenda{position:relative;height:172px;overflow:hidden;border-bottom:1px solid #2a3242;background:radial-gradient(ellipse 40% 55% at 50% 60%,#b8262680,transparent),radial-gradient(#2a3140 1px,transparent 1.5px) 0 0/16px 16px,#151a25}
+
+.kat-vip{color:#f5be4b;font-size:14px;font-weight:700}
+.kat-svip{color:#ff9b3d;font-size:14px;font-weight:700}
+.kat-elita{color:#b99aff;font-size:14px;font-weight:700}
+.kat-legenda{color:#ff6b6b;font-size:14px;font-weight:700}
+
+
+.tag-vip{position:absolute;top:12px;left:12px;padding:5px 9px;border:1px solid #346096;border-radius:4px;background:#1b263a;color:#f5be4b;font-size:11px;font-weight:700}
+.tag-svip{position:absolute;top:12px;left:12px;padding:5px 9px;border:1px solid #a85a12;border-radius:4px;background:#33240f;color:#ff9f2e;font-size:11px;font-weight:700}
+.tag-elita{position:absolute;top:12px;left:12px;padding:5px 9px;border:1px solid #346096;border-radius:4px;background:#1b263a;color:#b99aff;font-size:11px;font-weight:700}
+.tag-legenda{position:absolute;top:12px;left:12px;padding:5px 9px;border:1px solid #346096;border-radius:4px;background:#1b263a;color:#ff6b6b;font-size:11px;font-weight:700}
